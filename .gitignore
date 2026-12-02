@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Visual Studio
+.vs/
+*.slnx
+
+# Explanation PDF
+padl/padl_explain.pdf
